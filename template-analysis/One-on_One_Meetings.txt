@@ -1,0 +1,102 @@
+Brandon/Caroline 1:1 Meeting notes
+
+Meeting Date: Feb 1, 2023
+
+Note: Always have a clear and pre-set agenda for your meetings. In these meetings, please feel free to include feedback for your manager.
+
+
+
+You should have frequent 1:1 meeting with your manager. Either once-a-week or bi-weekly is a good starting point
+
+Workload Score
+
+Score: [e.g., 5/10] (Explain your score. Use a scale of 0 to 10, where 5 is the ideal workload, above 5 means you're overworked, and below 5 means you have extra bandwidth.)
+
+Notes: [e.g., "Busy but manageable," or "Need additional resources on Project X."]
+
+Note: Your manager can’t help you unless you tell them. Let them know how much work you have (can you handle more? Too much work?) It is important for them to know if you’re overwhelmed with work or have extra bandwidth. 
+
+
+
+An easy way to convey your workload is a simple scale, such as 0 to 10, where 5 is the ideal point.
+
+Project Updates
+
+Note: This section should be kept simple. Use this section to share key updates and next steps. If blocked, note any assistance needed
+
+Status - what is happening right now
+
+Next step - what will i be doing next
+
+
+
+
+
+Login flow update project:
+
+Status: [on track]
+
+Next step: training documentation. Get feedback
+
+Project 2
+
+Status: [high risk] Blocked on marketing team. More details
+
+Next step: talk to Marketing team lead for next steps
+
+
+
+Upcoming Priorities
+
+Note: In this section, include the tasks that you are either working on right now or will be working on soon. The goal here is to help your manager know what these tasks are. And align on the priorities and the sequence of tackling them. 
+
+High
+
+Complete training documentation and complete training [ETA 20 Feb]
+
+Set up meeting with Marketing team lead and others [ETA tomorrow]
+
+Medium
+
+Create deck for Project Update to Product leadership [ETA 13 March]
+
+
+
+Other Updates
+
+Note: Use this section to include all topics that are not project or task related, but still important to my success. Some examples below
+
+Team changes: 2 engineers joining team in 1 month.
+
+Business/non eng. updates: Marketing team introduced a new checklist.
+
+PTO: taking off in the last week of Feb
+
+
+
+Career Discussion
+
+Note: At most, it should be once-a-month
+
+
+
+Use this to talk:
+
+about career plans and aspirations
+
+Align on opportunity areas, so you can both align on what you should focus on to become better 
+
+Get feedback on specific aspects. For example you can discuss recent emails, presentations, etc and know how your manager thought you did on them.
+
+Aspirations: increase scope of work in next 8-10 months. Transition to next level in 15-18 months
+
+Major opportunity areas: deliver complex projects, mentor junior PMs, more details
+
+Feedback from last quarter.
+
+Manager's Update (to be updated by manager)
+
+
+
+
+

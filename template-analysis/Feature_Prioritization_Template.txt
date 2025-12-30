@@ -1,0 +1,226 @@
+Feature Prioritization Session
+
+Note: Feature prioritization requires balancing user value, business value, and effort. Use a consistent framework and document decisions for future reference.
+
+
+
+Date: [Date]
+
+Product Area: [Product/Feature Area]
+
+Planning Horizon: [Quarter / Half / Year]
+
+Attendees: [Names and Roles]
+
+Facilitator: [Name]
+
+
+
+1. Prioritization Framework
+
+Note: Document the framework used for this session. Common frameworks: RICE, ICE, MoSCoW, Value vs Effort.
+
+Framework: [RICE / ICE / Value vs Effort / Custom]
+
+
+
+Scoring Criteria
+
+Impact: [How we measure - e.g., users affected, revenue potential]
+
+Confidence: [How certain are we about the impact?]
+
+Effort: [How we estimate - T-shirt sizes, story points, weeks]
+
+Reach: [For RICE - number of users/customers affected]
+
+
+
+2. Strategic Context
+
+Note: What strategic priorities should inform our decisions?
+
+Company Goals: [Relevant company OKRs]
+
+Product Strategy: [Key product priorities]
+
+User Feedback Themes: [Top user requests]
+
+Competitive Pressure: [Features competitors have]
+
+Technical Considerations: [Tech debt, platform changes]
+
+
+
+3. Features Under Consideration
+
+Note: List all features being considered with scores. Add rows as needed.
+
+
+
+Feature 1: [Feature Name]
+
+Description: [Brief description]
+
+User Problem Solved: [What problem does this solve?]
+
+Impact: [Score and rationale]
+
+Confidence: [Score and rationale]
+
+Effort: [Estimate and basis]
+
+Reach: [Users affected]
+
+Total Score: [Calculated score]
+
+Dependencies: [Other work needed]
+
+
+
+Feature 2: [Feature Name]
+
+Description: [Brief description]
+
+User Problem: [Problem solved]
+
+Impact: [Score]
+
+Confidence: [Score]
+
+Effort: [Estimate]
+
+Total Score: [Score]
+
+
+
+Feature 3: [Feature Name]
+
+Description: [Brief description]
+
+Impact: [Score]
+
+Confidence: [Score]
+
+Effort: [Estimate]
+
+Total Score: [Score]
+
+
+
+4. Prioritization Matrix
+
+Note: Summary view of all features scored.
+
+Feature
+
+Impact
+
+Confidence
+
+Effort
+
+Reach
+
+Score
+
+[Feature 1]
+
+[1-10]
+
+[%]
+
+[S/M/L]
+
+[#]
+
+[X]
+
+[Feature 2]
+
+[1-10]
+
+[%]
+
+[S/M/L]
+
+[#]
+
+[X]
+
+
+
+5. Discussion & Trade-offs
+
+Note: Document key discussions and trade-off decisions.
+
+Trade-offs Considered
+
+[Trade-off discussed] - Decision: [What was decided]
+
+[Feature A vs Feature B] - Decision: [Which and why]
+
+
+
+Dissenting Views
+
+[Disagreement] - Raised by: [Name] - Resolution: [How resolved]
+
+
+
+6. Final Prioritized List
+
+Note: The final ranked list of features for the planning period.
+
+Tier 1: Must Do
+
+[Feature] - Target: [Timeline]
+
+[Feature] - Target: [Timeline]
+
+
+
+Tier 2: Should Do
+
+[Feature] - Target: [Timeline if capacity]
+
+[Feature] - Target: [Timeline]
+
+
+
+Tier 3: Could Do (If Time Permits)
+
+[Feature]
+
+
+
+Not Doing (Deprioritized)
+
+[Feature] - Reason: [Why deprioritized]
+
+[Feature] - Reason: [Why not now]
+
+
+
+7. Decisions & Rationale
+
+Note: Document key decisions for future reference.
+
+Decision: [Key prioritization decision]
+
+Rationale: [Why this was decided]
+
+Decided by: [Name(s)]
+
+
+
+8. Action Items
+
+Update roadmap with priorities - Owner: [Name] - Due: [Date]
+
+Communicate priorities to [team] - Owner: [Name] - Due: [Date]
+
+Create PRDs for Tier 1 items - Owner: [Name] - Due: [Date]
+
+Schedule next prioritization: [Date]
+

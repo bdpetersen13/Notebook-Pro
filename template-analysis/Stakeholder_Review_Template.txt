@@ -1,0 +1,164 @@
+Stakeholder Review Meeting
+
+Note: Stakeholder reviews ensure alignment across teams. Capture feedback, concerns, and sign-offs. Be explicit about what you need from each stakeholder.
+
+
+
+Date: [Date]
+
+Project/Feature: [Name]
+
+Review Type: [Kickoff / Design Review / Go/No-Go / Post-Launch]
+
+Presenter: [Name]
+
+Materials: [Link to deck/docs]
+
+
+
+1. Attendees & Roles
+
+Note: Document who attended and their role in the decision. Track whose input you still need.
+
+Name
+
+Team
+
+Role
+
+Sign-Off Status
+
+[Name]
+
+[Engineering]
+
+[Approver]
+
+[Approved / Pending / Blocked]
+
+[Name]
+
+[Design]
+
+[Consulted]
+
+[Approved / Pending]
+
+
+
+Missing Stakeholders
+
+[Name] - [Team] - Need input on: [Topic]
+
+
+
+2. Review Summary
+
+Note: Brief overview of what was presented and the key ask.
+
+Purpose: [What was reviewed and why]
+
+Key Ask: [What decision/approval was needed]
+
+Decision Needed By: [Date]
+
+
+
+3. Feedback by Stakeholder
+
+Note: Capture each stakeholder's feedback separately. This helps track who said what.
+
+[Stakeholder Name] - [Team]
+
+Overall Sentiment: [Supportive / Concerns / Blocking]
+
+Feedback: [Their comments]
+
+Concerns Raised: [Specific concerns]
+
+Requested Changes: [What they want changed]
+
+Questions: [Questions they asked]
+
+
+
+[Stakeholder Name 2] - [Team]
+
+Overall Sentiment: [Supportive / Concerns / Blocking]
+
+Feedback: [Their comments]
+
+
+
+4. Key Concerns Summary
+
+Note: Consolidate the main concerns across all stakeholders. Prioritize resolution.
+
+Concern 1: [Description]
+
+Raised by: [Name(s)]
+
+Severity: [Blocking / Major / Minor]
+
+Resolution plan: [How we'll address]
+
+Concern 2: [Description]
+
+Raised by: [Name(s)]
+
+Resolution plan: [How we'll address]
+
+
+
+5. Decisions Made
+
+Note: Document explicit decisions made during the meeting.
+
+Decision 1: [What was decided]
+
+Made by: [Name]
+
+Rationale: [Why]
+
+Decision 2: [What was decided]
+
+
+
+6. Open Items
+
+Note: Items that couldn't be resolved in the meeting.
+
+Item: [Unresolved topic]
+
+Blocker: [What's preventing resolution]
+
+Owner: [Name]
+
+Resolution date: [When]
+
+
+
+7. Sign-Off Status
+
+Note: Track who has approved and who is still pending. Follow up on pending approvals.
+
+Approved By: [Names who signed off]
+
+Pending: [Names still needed]
+
+Blocked Until: [What needs to happen before approval]
+
+Target Full Approval: [Date]
+
+
+
+8. Action Items
+
+[Action] - Owner: [Name] - Due: [Date]
+
+Address [Stakeholder] concerns - Owner: [Name] - Due: [Date]
+
+Follow up on pending approvals - Owner: [PM] - Due: [Date]
+
+Schedule follow-up review: [Yes/No] - [Date]
+

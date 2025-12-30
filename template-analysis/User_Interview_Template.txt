@@ -1,0 +1,174 @@
+User Interview Notes
+
+Note: User interviews help validate product decisions and understand user behavior. Focus on past behaviors, not future intentions. Use 'Tell me about a time when...' instead of 'Would you use...'
+
+
+
+Date: [Date]
+
+Participant: [Name / User ID]
+
+User Segment: [e.g., Power User / New User / Churned User]
+
+Interviewer: [Your Name]
+
+Interview Type: [Discovery / Usability / Feedback]
+
+Recording Link: [Link if recorded]
+
+
+
+1. Research Objectives
+
+Note: Define what you're trying to learn before the interview. This keeps you focused.
+
+Primary Objective: [What's the main question you need answered?]
+
+Secondary Objectives: 
+
+[Additional question 1]
+
+[Additional question 2]
+
+
+
+2. Participant Background
+
+Note: Context about the user helps you interpret their feedback correctly.
+
+How long using product: [Duration]
+
+Usage frequency: [Daily / Weekly / Monthly]
+
+Primary use case: [What do they mainly use it for?]
+
+Technical proficiency: [Low / Medium / High]
+
+Relevant tools also used: [Competitor products / Adjacent tools]
+
+
+
+3. Current Behavior & Workflow
+
+Note: Understand how they actually use the product today. Watch for gaps between what they say and what they do.
+
+Tasks They Perform
+
+[Task 1]: [How they currently do it]
+
+Frequency: [How often]
+
+Time spent: [Duration]
+
+[Task 2]: [How they currently do it]
+
+
+
+Journey Observations
+
+[Step 1 in their workflow]
+
+[Step 2 in their workflow]
+
+[Where they get stuck or frustrated]
+
+
+
+4. Pain Points & Frustrations
+
+Note: Capture specific problems. Use the severity scale: Critical (blocks them) / Major (significant friction) / Minor (annoyance)
+
+Pain Point 1: [Description]
+
+Severity: [Critical / Major / Minor]
+
+Frequency: [Every time / Often / Sometimes / Rarely]
+
+Quote: "[User's exact words]"
+
+Observed behavior: [What you saw them do]
+
+Pain Point 2: [Description]
+
+Severity: [Level]
+
+Quote: "[User's exact words]"
+
+
+
+5. Delighters & Positive Moments
+
+Note: What's working well? Understanding positive moments is as important as pain points.
+
+[Feature/aspect they love] - "[Quote]"
+
+[Unexpected positive use case]
+
+[What keeps them using the product]
+
+
+
+6. Feature/Concept Feedback
+
+Note: If testing specific features or concepts, capture reactions here. Note both verbal and non-verbal responses.
+
+Concept A: [Name/Description]
+
+Initial Reaction: [Positive / Neutral / Negative / Confused]
+
+Comprehension: [Did they understand it?]
+
+Perceived Value: [How valuable did they find it?]
+
+Concerns Raised: [Any objections or worries]
+
+Key Quote: "[What they said]"
+
+
+
+7. Unmet Needs & Requests
+
+Note: What do they wish the product did? Distinguish between explicit requests and underlying needs.
+
+Request: [What they asked for]
+
+Underlying need: [The real problem they're trying to solve]
+
+Priority for them: [How important is this?]
+
+
+
+8. Key Insights Summary
+
+Note: Synthesize the most important learnings. What should the team know?
+
+Top 3 Insights
+
+[Insight 1]
+
+[Insight 2]
+
+[Insight 3]
+
+
+
+Patterns Noticed
+
+[Any patterns connecting to other interviews]
+
+
+
+Recommended Actions
+
+[What should we do based on this interview?]
+
+
+
+9. Raw Notes & Quotes
+
+Note: Capture verbatim quotes and observations during the interview. Clean up and organize after.
+
+[Timestamp] - [Raw note]
+
+[Timestamp] - "[Verbatim quote]"
+

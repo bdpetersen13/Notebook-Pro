@@ -1,0 +1,150 @@
+Sprint Retrospective
+
+Note: Retrospectives are about continuous improvement. Create a safe space for honest feedback. Focus on systems and processes, not individuals. The goal is actionable improvements, not venting.
+
+
+
+Sprint: [Sprint Name/Number]
+
+Date: [Date]
+
+Team: [Team Name]
+
+Facilitator: [Name]
+
+Attendees: [Names]
+
+
+
+1. Sprint Summary
+
+Note: Quick recap of what the sprint was about and how it went.
+
+Sprint Goal: [What we set out to accomplish]
+
+Goal Achievement: [Fully Met / Partially Met / Not Met]
+
+Stories Completed: [X of Y planned]
+
+Story Points: [X of Y committed]
+
+Velocity: [This sprint] vs [Average: X]
+
+
+
+2. What Went Well
+
+Note: Celebrate successes. What should we keep doing? Be specific about what worked and why.
+
+[Win 1]: [Description]
+
+Why it worked: [Root cause of success]
+
+Contributed by: [Team member(s)]
+
+[Win 2]: [Description]
+
+Why it worked: [Root cause]
+
+[Win 3]: [Description]
+
+
+
+3. What Didn't Go Well
+
+Note: Be constructive, not critical. Focus on circumstances and processes, not people. What can we learn?
+
+[Issue 1]: [Description]
+
+Impact: [How did this affect the sprint?]
+
+Root cause: [Why did this happen?]
+
+Contributing factors: [What made it worse?]
+
+[Issue 2]: [Description]
+
+Impact: [Effect on sprint]
+
+Root cause: [Why?]
+
+[Issue 3]: [Description]
+
+
+
+4. What We Learned
+
+Note: Key insights from this sprint. What will we do differently?
+
+[Learning 1] - [How we'll apply it]
+
+[Learning 2] - [How we'll apply it]
+
+[Learning 3] - [How we'll apply it]
+
+
+
+5. Action Items for Next Sprint
+
+Note: Maximum 2-3 actionable improvements. Be specific. Assign owners. Follow up in next retro.
+
+Action 1: [Specific improvement to implement]
+
+Owner: [Name]
+
+Success criteria: [How we'll know it worked]
+
+Due: [By when]
+
+Action 2: [Specific improvement]
+
+Owner: [Name]
+
+Success criteria: [Measurable outcome]
+
+Action 3: [Specific improvement]
+
+Owner: [Name]
+
+
+
+6. Previous Action Items Review
+
+Note: Review commitments from last retro. Did we follow through? Hold ourselves accountable.
+
+Action: [Previous commitment]
+
+Status: [Completed / In Progress / Not Started / Abandoned]
+
+Outcome: [What happened?]
+
+
+
+7. Team Health & Morale
+
+Note: Optional but valuable. Check in on how the team is feeling.
+
+Team Energy Level: [High / Medium / Low]
+
+Collaboration Quality: [Excellent / Good / Needs Improvement]
+
+Morale Trend: [Improving / Stable / Declining]
+
+
+
+Shoutouts & Recognition
+
+[Name] - [Recognition for contribution]
+
+[Name] - [Recognition]
+
+
+
+8. Discussion Notes
+
+Note: Capture key discussion points and decisions made during the retro.
+
+[Topic discussed] - [Outcome/Decision]
+
+[Topic discussed] - [Outcome/Decision]
+

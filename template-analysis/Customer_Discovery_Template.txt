@@ -1,0 +1,172 @@
+Customer Discovery Session
+
+Note: Customer discovery sessions help you understand your target market, validate assumptions, and uncover unmet needs. Focus on open-ended questions and let the customer lead the conversation. Avoid pitching or leading questions.
+
+
+
+Date: [Date]
+
+Customer/Company: [Customer Name / Company]
+
+Customer Role: [Title/Role]
+
+Interviewer(s): [Your Name(s)]
+
+Industry/Segment: [Industry]
+
+
+
+1. Pre-Session Preparation
+
+Note: Before the session, document your assumptions and hypotheses. This helps you stay focused and measure what you learned.
+
+Hypotheses to Validate
+
+Hypothesis 1: [e.g., 'Our target users struggle with X']
+
+Hypothesis 2: [e.g., 'Users currently solve this by doing Y']
+
+Hypothesis 3: [e.g., 'Users would pay $Z for a solution']
+
+
+
+Key Questions to Answer
+
+[Primary question you need answered]
+
+[Secondary question]
+
+[Tertiary question]
+
+
+
+2. Customer Profile
+
+Note: Capture context about the customer to help segment insights later.
+
+Company Size: [e.g., 50-200 employees]
+
+Role in Buying Decision: [Decision maker / Influencer / End user]
+
+Current Solutions Used: [Tools/processes they use today]
+
+How They Found Us: [Referral / Cold outreach / Inbound]
+
+
+
+3. Problem Discovery
+
+Note: Focus on understanding the problem deeply. Use the 5 Whys technique. Capture exact quotes when possible.
+
+Current Workflow/Process
+
+[How do they currently handle this task/problem?]
+
+[Detailed step they mentioned]
+
+
+
+Pain Points Identified
+
+Pain Point 1: [Description]
+
+Frequency: [How often does this occur?]
+
+Impact: [What happens when this occurs?]
+
+Quote: "[Exact customer words]"
+
+Pain Point 2: [Description]
+
+Frequency: [How often?]
+
+Impact: [What happens?]
+
+
+
+Workarounds They've Tried
+
+[Solution 1 they tried] - Result: [worked/didn't work because...]
+
+[Solution 2 they tried] - Result: [worked/didn't work because...]
+
+
+
+4. Value & Prioritization
+
+Note: Understand how important solving this problem is relative to other priorities.
+
+Priority Level: [High / Medium / Low] - [Why?]
+
+Time Spent on Problem: [X hours/week or month]
+
+Cost of Problem: [Dollar impact if quantifiable]
+
+Who Else is Affected: [Other roles/teams impacted]
+
+
+
+5. Solution Exploration
+
+Note: If appropriate, explore what an ideal solution looks like. Avoid pitching your solution - let them describe their ideal.
+
+Ideal Solution Characteristics
+
+[What would a perfect solution look like to them?]
+
+[Must-have features mentioned]
+
+[Nice-to-have features mentioned]
+
+
+
+Willingness to Pay/Adopt
+
+Budget Authority: [Yes/No - If no, who has it?]
+
+Price Sensitivity: [What would they expect to pay?]
+
+Switching Costs: [What would make them switch from current solution?]
+
+
+
+6. Key Insights & Learnings
+
+Note: Synthesize what you learned. Be honest about what confirms vs. contradicts your hypotheses.
+
+Hypotheses Validated
+
+[Which hypotheses were confirmed?]
+
+
+
+Hypotheses Invalidated
+
+[Which hypotheses were disproven? What did you learn instead?]
+
+
+
+Surprising Discoveries
+
+[What did you learn that you didn't expect?]
+
+
+
+Quotes to Remember
+
+"[Powerful quote 1]"
+
+"[Powerful quote 2]"
+
+
+
+7. Follow-Up Actions
+
+[Action 1] - Owner: [Name] - Due: [Date]
+
+[Action 2] - Owner: [Name] - Due: [Date]
+
+Send thank you email with [any promised materials]
+
+Schedule follow-up: [Yes/No] - [Reason/Context]
+

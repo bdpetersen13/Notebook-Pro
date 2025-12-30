@@ -1,0 +1,210 @@
+Critical Issue / Incident Report
+
+Note: Use this template for P0/P1 incidents, outages, or critical bugs. Speed matters - fill in what you know now and update as you learn more. This becomes the official record.
+
+
+
+SEVERITY: [P0 / P1 / P2]
+
+STATUS: [Investigating / Identified / Monitoring / Resolved]
+
+
+
+Issue ID: [INC-XXXX]
+
+Title: [Brief descriptive title]
+
+Reported By: [Name]
+
+Incident Commander: [Name]
+
+Reported Time: [Date Time Timezone]
+
+Resolved Time: [Date Time Timezone / Ongoing]
+
+Duration: [Total time / Ongoing]
+
+
+
+1. Impact Assessment
+
+Note: Quantify impact immediately. This determines priority and resource allocation.
+
+Users Affected: [Number or % of users]
+
+Revenue Impact: [$ amount or N/A]
+
+Affected Services: [List of services/features]
+
+Affected Regions: [Geographic regions or All]
+
+Customer Segments: [Enterprise / SMB / All]
+
+SLA Breach Risk: [Yes / No - Details]
+
+
+
+2. Issue Description
+
+Note: What is happening? Be factual and specific. Avoid speculation until root cause is confirmed.
+
+Symptoms
+
+[Observable symptom 1]
+
+[Observable symptom 2]
+
+[Error messages seen]
+
+
+
+How to Reproduce
+
+Step 1: [Action]
+
+Step 2: [Action]
+
+Expected: [What should happen]
+
+Actual: [What is happening]
+
+
+
+3. Timeline
+
+Note: Detailed chronological record. Include all significant events, decisions, and actions.
+
+[Time]: [Event - First report of issue]
+
+[Time]: [Event - Incident declared, IC assigned]
+
+[Time]: [Event - Initial investigation findings]
+
+[Time]: [Event - Mitigation attempted]
+
+[Time]: [Event - Root cause identified]
+
+[Time]: [Event - Fix deployed]
+
+[Time]: [Event - Confirmed resolved]
+
+
+
+4. Root Cause Analysis
+
+Note: Complete after resolution. Use 5 Whys or similar technique. Be honest about what failed.
+
+Root Cause: [Technical description of what went wrong]
+
+
+
+5 Whys Analysis
+
+Why 1: [First level cause]
+
+Why 2: [Second level cause]
+
+Why 3: [Third level cause]
+
+Why 4: [Fourth level cause]
+
+Why 5: [Root cause]
+
+
+
+Contributing Factors
+
+[Factor that made this worse or possible]
+
+[Process gap that allowed this]
+
+[Technical debt involved]
+
+
+
+5. Resolution & Mitigation
+
+Note: What was done to fix it? Distinguish between immediate fix and permanent solution.
+
+Immediate Actions Taken
+
+[Action 1] - [Time] - [Who]
+
+[Action 2] - [Time] - [Who]
+
+
+
+Permanent Fix
+
+Fix Description: [What was implemented]
+
+PR/Commit: [Link]
+
+Deployed: [Time]
+
+Verified By: [Name]
+
+
+
+6. Communication Log
+
+Note: Track all stakeholder communications. Who was informed? When?
+
+[Time]: Internal Slack/Email - [Summary]
+
+[Time]: Status Page Updated - [Message]
+
+[Time]: Customer Communication - [Summary]
+
+[Time]: Executive Update - [To whom]
+
+
+
+7. Action Items (Post-Incident)
+
+Note: Prevent recurrence. Each action item needs an owner and deadline.
+
+Action 1: [Preventive measure]
+
+Owner: [Name]
+
+Priority: [P0/P1/P2]
+
+Due: [Date]
+
+Status: [Not Started / In Progress / Complete]
+
+Action 2: [Monitoring/alerting improvement]
+
+Owner: [Name]
+
+Due: [Date]
+
+Action 3: [Process improvement]
+
+Owner: [Name]
+
+Due: [Date]
+
+
+
+8. Lessons Learned
+
+Note: What did we learn? Share with the team. Blameless culture - focus on systems, not people.
+
+What Went Well
+
+[Positive aspect of incident response]
+
+
+
+What Could Improve
+
+[Gap in detection/response/communication]
+
+
+
+Process Changes Recommended
+
+[Recommended change to prevent recurrence]
+

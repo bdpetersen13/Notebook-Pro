@@ -1,0 +1,194 @@
+Competitive Analysis Session
+
+Note: Regular competitive analysis helps inform product strategy. Track competitors systematically. Focus on insights that drive action, not just feature lists.
+
+
+
+Date: [Date]
+
+Analyst: [Name]
+
+Focus Area: [Product area or market segment]
+
+Review Cadence: [Monthly / Quarterly / Ad-hoc]
+
+
+
+1. Competitive Landscape Overview
+
+Note: Map out the competitive landscape. Categorize competitors by type and threat level.
+
+Direct Competitors
+
+[Competitor 1] - [Brief description] - Threat Level: [High/Med/Low]
+
+[Competitor 2] - [Brief description] - Threat Level: [High/Med/Low]
+
+
+
+Indirect Competitors
+
+[Competitor] - [How they compete indirectly]
+
+
+
+Emerging Threats
+
+[New entrant/Startup] - [Why they're notable]
+
+
+
+2. Competitor Deep Dive: [Competitor Name]
+
+Note: Detailed analysis of key competitor. Repeat this section for each major competitor.
+
+Company Overview
+
+Funding/Size: [Funding stage, employee count, revenue if known]
+
+Target Market: [Who they're targeting]
+
+Positioning: [How they position themselves]
+
+Recent News: [Notable announcements, launches, changes]
+
+
+
+Product Analysis
+
+Core Offering: [Main product/features]
+
+Key Differentiators: [What makes them unique]
+
+Pricing: [Pricing model and tiers]
+
+Technology: [Notable tech choices]
+
+
+
+Strengths
+
+[Strength 1] - [Evidence/source]
+
+[Strength 2]
+
+
+
+Weaknesses
+
+[Weakness 1] - [Evidence/source]
+
+[Weakness 2]
+
+
+
+Recent Moves
+
+[Date]: [Action/announcement]
+
+[Date]: [Action/announcement]
+
+
+
+3. Feature Comparison
+
+Note: Compare key features. Focus on features that matter to customers, not exhaustive lists.
+
+Feature
+
+Us
+
+Competitor A
+
+Competitor B
+
+[Feature 1]
+
+[Yes/No/Partial]
+
+[Yes/No/Partial]
+
+[Yes/No/Partial]
+
+[Feature 2]
+
+[Status]
+
+[Status]
+
+[Status]
+
+
+
+4. Win/Loss Analysis
+
+Note: Track why customers choose us or competitors. This is gold for product strategy.
+
+Why Customers Choose Us
+
+[Reason 1] - Mentioned by [X] customers
+
+[Reason 2]
+
+
+
+Why We Lose to [Competitor]
+
+[Reason 1] - [Quote from lost deal]
+
+[Reason 2]
+
+
+
+Switching Triggers
+
+[What causes customers to consider switching]
+
+
+
+5. Market Positioning
+
+Note: Understand how each player positions in the market.
+
+Our Positioning: [How we position ourselves]
+
+Gap in Market: [Underserved segment or need]
+
+Opportunity: [Where we can differentiate further]
+
+
+
+6. Strategic Implications
+
+Note: Turn analysis into action. What should we do differently?
+
+Product Strategy Implications
+
+[Recommendation for product roadmap]
+
+[Feature we should prioritize/deprioritize]
+
+
+
+Go-to-Market Implications
+
+[Messaging change recommendation]
+
+[Sales enablement need]
+
+
+
+Pricing Implications
+
+[Pricing strategy consideration]
+
+
+
+7. Action Items
+
+[Action] - Owner: [Name] - Due: [Date]
+
+Update competitive battlecard - Owner: [Name] - Due: [Date]
+
+Share findings with [team] - Owner: [Name] - Due: [Date]
+

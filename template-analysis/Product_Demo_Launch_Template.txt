@@ -1,0 +1,180 @@
+Product Demo / Launch Meeting
+
+Note: Demo and launch meetings showcase new features to stakeholders or customers. Capture feedback, questions, and follow-ups. This helps improve both the product and future demos.
+
+
+
+Date: [Date]
+
+Feature/Product: [Name]
+
+Demo Type: [Internal / Customer / Partner / All-Hands]
+
+Presenter(s): [Names]
+
+Audience: [Who attended]
+
+Recording: [Link if recorded]
+
+
+
+1. Demo Summary
+
+Note: Brief overview of what was demonstrated.
+
+Feature Demonstrated: [Name and brief description]
+
+Key Value Proposition: [Main benefit highlighted]
+
+Demo Scenario: [Use case demonstrated]
+
+Launch Status: [Beta / GA / Coming Soon]
+
+Availability: [Who can access and when]
+
+
+
+2. Audience Reactions
+
+Note: Track reactions to understand what resonates and what doesn't.
+
+Positive Reactions
+
+[Feature/aspect] - received positive response
+
+Quote: "[Positive feedback verbatim]" - [Name]
+
+
+
+Concerns/Skepticism
+
+[Area of concern] - [Who raised it]
+
+Quote: "[Concern verbatim]"
+
+
+
+Confusion Points
+
+[Where audience seemed confused] - Clarification needed: [What]
+
+
+
+3. Questions Asked
+
+Note: Track all questions - they reveal gaps in communication and feature needs.
+
+Q: [Question]
+
+Asked by: [Name]
+
+Answer given: [How you responded]
+
+Follow-up needed: [Yes/No]
+
+Q: [Question 2]
+
+Asked by: [Name]
+
+Answer: [Response]
+
+
+
+4. Feature Requests
+
+Note: New feature requests that came up. Capture even if out of scope - it's valuable signal.
+
+Request: [Feature requested]
+
+Requested by: [Name/Role]
+
+Use case: [Why they want it]
+
+Priority for them: [Critical/Nice-to-have]
+
+In roadmap?: [Yes/No/Future]
+
+
+
+5. Demo Feedback
+
+Note: Feedback on the demo itself, not just the feature. Helps improve future demos.
+
+What Worked Well
+
+[Aspect of demo that went well]
+
+
+
+What Could Improve
+
+[Aspect to improve for next time]
+
+
+
+Technical Issues
+
+[Any demo failures or glitches]
+
+
+
+6. Launch Readiness Check
+
+Note: For launch meetings - confirm all launch activities are ready.
+
+Launch Activity
+
+Owner
+
+Status
+
+Documentation ready
+
+[Name]
+
+[Done/In Progress]
+
+Marketing materials
+
+[Name]
+
+[Status]
+
+Support team trained
+
+[Name]
+
+[Status]
+
+Sales enablement done
+
+[Name]
+
+[Status]
+
+
+
+7. Go/No-Go Decision
+
+Note: For launch meetings - final decision on whether to proceed.
+
+Decision: [Go / No-Go / Delayed]
+
+Decision Maker: [Name]
+
+Launch Date: [Confirmed date]
+
+Blocking Issues: [Any issues that must be resolved]
+
+
+
+8. Action Items
+
+[Action] - Owner: [Name] - Due: [Date]
+
+Address feedback on [topic] - Owner: [Name] - Due: [Date]
+
+Send demo recording - Owner: [Name] - Due: [Date]
+
+Update documentation - Owner: [Name] - Due: [Date]
+

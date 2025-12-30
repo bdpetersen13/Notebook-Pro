@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Competitive_Analysis_Template",
+    "sections": 79,
+    "preview": "Competitive Analysis Session\n\nNote: Regular competitive analysis helps inform product strategy. Track competitors systematically. Focus on insights that drive action, not just feature lists.\n\n\n\nDate: ..."
+  },
+  {
+    "name": "Critical_Issue_Template",
+    "sections": 89,
+    "preview": "Critical Issue / Incident Report\n\nNote: Use this template for P0/P1 incidents, outages, or critical bugs. Speed matters - fill in what you know now and update as you learn more. This becomes the offic..."
+  },
+  {
+    "name": "Customer_Discovery_Template",
+    "sections": 71,
+    "preview": "Customer Discovery Session\n\nNote: Customer discovery sessions help you understand your target market, validate assumptions, and uncover unmet needs. Focus on open-ended questions and let the customer ..."
+  },
+  {
+    "name": "Daily_Standup_Template",
+    "sections": 44,
+    "preview": "Daily Standup Notes\n\nNote: Keep standups short (15 min max). Focus on blockers and coordination needs, not status reports. This template helps track patterns and blockers over time.\n\n\n\nSprint: [Sprint..."
+  },
+  {
+    "name": "Feature_Prioritization_Template",
+    "sections": 96,
+    "preview": "Feature Prioritization Session\n\nNote: Feature prioritization requires balancing user value, business value, and effort. Use a consistent framework and document decisions for future reference.\n\n\n\nDate:..."
+  },
+  {
+    "name": "Group_Meeting_Notes",
+    "sections": 55,
+    "preview": "Agenda Doc – Weekly Experience Team Meeting\n\nNote: Your title needs to be concise and represent the meetings topic and agenda\n\n\n\nItem\n\nDetails\n\nResources\n\nWiki Page, Project Updates, Marketing Plan\n\nR..."
+  },
+  {
+    "name": "One-on_One_Meetings",
+    "sections": 41,
+    "preview": "Brandon/Caroline 1:1 Meeting notes\n\nMeeting Date: Feb 1, 2023\n\nNote: Always have a clear and pre-set agenda for your meetings. In these meetings, please feel free to include feedback for your manager...."
+  },
+  {
+    "name": "PRD_Planning_Session_Template",
+    "sections": 90,
+    "preview": "PRD Planning Session Notes\n\nNote: This template captures discussion and decisions from PRD planning meetings. Use it to document context, decisions, and open questions that will feed into the final PR..."
+  },
+  {
+    "name": "Pitch_Meeting_Template",
+    "sections": 78,
+    "preview": "Pitch Meeting Notes\n\nNote: Use this template for investor pitches, sales presentations, or internal buy-in meetings. Track questions, concerns, and commitments carefully for follow-up.\n\n\n\nDate: [Date]..."
+  },
+  {
+    "name": "Product_Demo_Launch_Template",
+    "sections": 77,
+    "preview": "Product Demo / Launch Meeting\n\nNote: Demo and launch meetings showcase new features to stakeholders or customers. Capture feedback, questions, and follow-ups. This helps improve both the product and f..."
+  },
+  {
+    "name": "Quarterly_Planning_OKR_Template",
+    "sections": 92,
+    "preview": "Quarterly Planning / OKR Review\n\nNote: Quarterly planning aligns teams on priorities. Use this for both reviewing the past quarter and planning the next. Be honest about what worked and what didn't.\n\n..."
+  },
+  {
+    "name": "Sprint_Retrospective_Template",
+    "sections": 65,
+    "preview": "Sprint Retrospective\n\nNote: Retrospectives are about continuous improvement. Create a safe space for honest feedback. Focus on systems and processes, not individuals. The goal is actionable improvemen..."
+  },
+  {
+    "name": "Stakeholder_Review_Template",
+    "sections": 71,
+    "preview": "Stakeholder Review Meeting\n\nNote: Stakeholder reviews ensure alignment across teams. Capture feedback, concerns, and sign-offs. Be explicit about what you need from each stakeholder.\n\n\n\nDate: [Date]\n\n..."
+  },
+  {
+    "name": "User_Interview_Template",
+    "sections": 74,
+    "preview": "User Interview Notes\n\nNote: User interviews help validate product decisions and understand user behavior. Focus on past behaviors, not future intentions. Use 'Tell me about a time when...' instead of ..."
+  }
+]

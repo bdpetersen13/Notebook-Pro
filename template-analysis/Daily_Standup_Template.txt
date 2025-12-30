@@ -1,0 +1,112 @@
+Daily Standup Notes
+
+Note: Keep standups short (15 min max). Focus on blockers and coordination needs, not status reports. This template helps track patterns and blockers over time.
+
+
+
+Sprint: [Sprint Name/Number]
+
+Team: [Team Name]
+
+
+
+Date: [Today's Date]
+
+Attendees: [Names]
+
+Absent: [Names]
+
+
+
+Team Updates
+
+Note: Each person shares: (1) What they completed, (2) What they're working on, (3) Any blockers. Keep it brief - details go to parking lot.
+
+
+
+[Team Member 1]
+
+Yesterday: [Completed items]
+
+Today: [Planned work]
+
+Blockers: [None / Description]
+
+
+
+[Team Member 2]
+
+Yesterday: [Completed items]
+
+Today: [Planned work]
+
+Blockers: [None / Description]
+
+
+
+[Team Member 3]
+
+Yesterday: [Completed items]
+
+Today: [Planned work]
+
+Blockers: [None / Description]
+
+
+
+Blockers & Dependencies
+
+Note: Track blockers explicitly. Assign owners and set resolution dates. Escalate if blocked >1 day.
+
+Blocker: [Description]
+
+Affecting: [Who/What is blocked]
+
+Owner to resolve: [Name]
+
+ETA: [When will it be resolved]
+
+Status: [New / In Progress / Resolved]
+
+
+
+Sprint Health Check
+
+Note: Quick pulse check on sprint progress. Update daily.
+
+Sprint Goal Progress: [On Track / At Risk / Behind]
+
+Days Remaining: [X days]
+
+Stories Completed: [X of Y]
+
+Story Points Done: [X of Y]
+
+
+
+Parking Lot
+
+Note: Topics needing discussion but not suitable for standup. Schedule separate time.
+
+[Topic] - [Who needs to discuss] - [Scheduled time?]
+
+
+
+Announcements
+
+[Any team-wide announcements]
+
+[Upcoming meetings/events]
+
+[Process changes]
+
+
+
+──────────────────────────────────────────────────
+
+
+
+Date: [Previous Date]
+
+[Previous standup notes in reverse chronological order]
+

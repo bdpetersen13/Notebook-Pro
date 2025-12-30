@@ -1,0 +1,260 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* TipTap Editor Styles */
+.ProseMirror {
+  outline: none;
+  min-height: 300px;
+  padding: 1rem;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #adb5bd;
+  pointer-events: none;
+  height: 0;
+}
+
+.ProseMirror h1 {
+  @apply text-3xl font-bold mt-6 mb-4;
+}
+
+.ProseMirror h2 {
+  @apply text-2xl font-bold mt-5 mb-3;
+}
+
+.ProseMirror h3 {
+  @apply text-xl font-bold mt-4 mb-2;
+}
+
+.ProseMirror ul,
+.ProseMirror ol {
+  @apply pl-6 my-4;
+}
+
+.ProseMirror ul {
+  @apply list-disc;
+}
+
+.ProseMirror ol {
+  @apply list-decimal;
+}
+
+.ProseMirror ul[data-type="taskList"] {
+  @apply list-none pl-0;
+}
+
+.ProseMirror ul[data-type="taskList"] li {
+  @apply flex items-start gap-2 mb-2;
+}
+
+.ProseMirror ul[data-type="taskList"] li > label {
+  @apply flex-none;
+}
+
+.ProseMirror ul[data-type="taskList"] li > div {
+  @apply flex-1;
+}
+
+.ProseMirror strong {
+  @apply font-bold;
+}
+
+.ProseMirror em {
+  @apply italic;
+}
+
+.ProseMirror code {
+  @apply bg-muted px-1.5 py-0.5 rounded text-sm;
+}
+
+.ProseMirror blockquote {
+  @apply border-l-4 border-muted-foreground pl-4 italic my-4;
+}
+
+.ProseMirror hr {
+  @apply my-6 border-t;
+}
+
+/* Code Block Styles with Syntax Highlighting */
+.ProseMirror pre {
+  @apply bg-gray-100 dark:bg-gray-800 rounded-lg p-4 overflow-x-auto my-4;
+  font-family: 'Fira Code', 'Menlo', 'Monaco', 'Courier New', monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #1f2937; /* Dark gray for light mode */
+}
+
+.dark .ProseMirror pre {
+  color: #e5e7eb; /* Light gray for dark mode */
+}
+
+.ProseMirror pre code {
+  @apply bg-transparent p-0;
+  color: inherit;
+}
+
+/* Syntax highlighting classes for lowlight */
+.hljs-comment,
+.hljs-quote {
+  @apply text-gray-500 dark:text-gray-400 italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-type {
+  @apply text-purple-600 dark:text-purple-400 font-semibold;
+}
+
+.hljs-string,
+.hljs-attr {
+  @apply text-green-600 dark:text-green-400;
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-boolean {
+  @apply text-orange-600 dark:text-orange-400;
+}
+
+.hljs-function,
+.hljs-title {
+  @apply text-blue-600 dark:text-blue-400 font-semibold;
+}
+
+.hljs-variable,
+.hljs-property {
+  @apply text-cyan-600 dark:text-cyan-400;
+}
+
+.hljs-built_in,
+.hljs-class {
+  @apply text-yellow-600 dark:text-yellow-400;
+}
+
+.hljs-meta {
+  @apply text-gray-600 dark:text-gray-300;
+}
+
+.hljs-tag {
+  @apply text-red-600 dark:text-red-400;
+}
+
+/* Table Styles */
+.ProseMirror table {
+  @apply border-collapse w-full my-4;
+  border: 1px solid;
+  @apply border-gray-300 dark:border-gray-600;
+  position: relative;
+}
+
+.ProseMirror th,
+.ProseMirror td {
+  @apply border px-3 py-2;
+  @apply border-gray-300 dark:border-gray-600;
+  min-width: 100px;
+  position: relative;
+  vertical-align: top;
+}
+
+.ProseMirror th {
+  @apply bg-gray-100 dark:bg-gray-800 font-semibold text-left;
+}
+
+.ProseMirror td {
+  @apply bg-white dark:bg-gray-900;
+}
+
+.ProseMirror .selectedCell {
+  @apply bg-blue-50 dark:bg-blue-900/20;
+}
+
+/* Table cell resize handle */
+.ProseMirror .column-resize-handle {
+  position: absolute;
+  right: -2px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  @apply bg-blue-500;
+  cursor: col-resize;
+  pointer-events: all;
+}
+
+/* Focus styles for code blocks and tables */
+.ProseMirror pre.ProseMirror-selectednode {
+  @apply outline outline-2 outline-blue-500 dark:outline-blue-400;
+}
+
+.ProseMirror table.ProseMirror-selectednode {
+  @apply outline outline-2 outline-blue-500 dark:outline-blue-400;
+}
+
+/* Table controls - context menu style */
+.ProseMirror table {
+  /* Enable table editing via keyboard shortcuts and standard TipTap commands */
+  /* Users can right-click or use Tab/Shift+Tab to navigate cells */
+}

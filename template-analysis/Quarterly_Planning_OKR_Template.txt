@@ -1,0 +1,222 @@
+Quarterly Planning / OKR Review
+
+Note: Quarterly planning aligns teams on priorities. Use this for both reviewing the past quarter and planning the next. Be honest about what worked and what didn't.
+
+
+
+Quarter: [Q1/Q2/Q3/Q4 Year]
+
+Team: [Team Name]
+
+Date: [Date]
+
+Attendees: [Names]
+
+Facilitator: [Name]
+
+
+
+PART 1: QUARTER IN REVIEW
+
+
+
+1. OKR Scorecard
+
+Note: Score each Key Result. Be honest - partial credit is fine. Use 0.0-1.0 scale.
+
+Objective 1: [Objective Statement]
+
+KR1: [Key Result statement]
+
+Target: [Target value]
+
+Actual: [Achieved value]
+
+Score: [0.0-1.0]
+
+Notes: [Context on result]
+
+KR2: [Key Result statement]
+
+Target: [Value] | Actual: [Value] | Score: [0.X]
+
+
+
+Objective 2: [Objective Statement]
+
+KR1: [Key Result]
+
+Target: [Value] | Actual: [Value] | Score: [0.X]
+
+
+
+Overall Quarter Score: [Average score]
+
+
+
+2. Key Accomplishments
+
+Note: Celebrate wins. What did the team ship or achieve?
+
+[Accomplishment 1] - Impact: [Measurable impact]
+
+[Accomplishment 2] - Impact: [Measurable impact]
+
+[Accomplishment 3]
+
+
+
+3. Misses & Learnings
+
+Note: What didn't we achieve? Why? No blame - focus on learning.
+
+Miss: [What we didn't achieve]
+
+Root cause: [Why we missed]
+
+Learning: [What we'll do differently]
+
+
+
+4. Metrics Review
+
+Note: Review key metrics trends over the quarter.
+
+[Metric 1]: [Start of Q] → [End of Q] ([+/-X%])
+
+[Metric 2]: [Start] → [End] ([Change])
+
+[Metric 3]: [Trend summary]
+
+
+
+PART 2: NEXT QUARTER PLANNING
+
+
+
+5. Strategic Context
+
+Note: What's the broader context for next quarter? Company priorities, market changes, etc.
+
+Company Priorities: [Key company OKRs or initiatives]
+
+Market Context: [Relevant market changes]
+
+Resource Changes: [Team changes, budget, etc.]
+
+Key Dependencies: [Cross-team dependencies]
+
+
+
+6. Proposed OKRs
+
+Note: Draft OKRs for next quarter. Aim for 3-5 objectives with 2-4 KRs each.
+
+Objective 1: [Draft Objective]
+
+Why this matters: [Strategic rationale]
+
+KR1: [Measurable key result]
+
+KR2: [Measurable key result]
+
+KR3: [Measurable key result]
+
+
+
+Objective 2: [Draft Objective]
+
+Why this matters: [Strategic rationale]
+
+KR1: [Measurable key result]
+
+KR2: [Measurable key result]
+
+
+
+Objective 3: [Draft Objective]
+
+Why this matters: [Rationale]
+
+KR1: [Key result]
+
+KR2: [Key result]
+
+
+
+7. Initiatives & Roadmap
+
+Note: What major initiatives will drive these OKRs?
+
+Initiative 1: [Name/Description]
+
+Supports: [Which OKR]
+
+T-shirt size: [S/M/L/XL]
+
+Owner: [Name]
+
+Initiative 2: [Name/Description]
+
+Supports: [OKR]
+
+Size: [Estimate]
+
+
+
+8. Risks & Dependencies
+
+Note: What could prevent us from hitting our OKRs?
+
+Risk: [Description]
+
+Likelihood: [High/Med/Low]
+
+Impact: [High/Med/Low]
+
+Mitigation: [Plan]
+
+
+
+Dependency: [What we need from another team]
+
+Team: [Team name]
+
+Status: [Confirmed/Pending]
+
+
+
+9. Resource & Capacity
+
+Note: Do we have the resources to achieve these OKRs?
+
+Team Capacity: [X sprints available, accounting for PTO, etc.]
+
+Capacity Allocated: [X% to OKR work, Y% to maintenance, etc.]
+
+Resource Gaps: [What we need but don't have]
+
+
+
+10. Decisions Needed
+
+Note: What needs to be decided to finalize the plan?
+
+Decision: [What needs to be decided]
+
+Decision maker: [Name]
+
+Needed by: [Date]
+
+
+
+11. Action Items
+
+Finalize OKRs - Owner: [Name] - Due: [Date]
+
+Communicate to stakeholders - Owner: [Name] - Due: [Date]
+
+Update roadmap - Owner: [Name] - Due: [Date]
+
+[Other action] - Owner: [Name] - Due: [Date]
+

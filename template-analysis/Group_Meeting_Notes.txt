@@ -1,0 +1,144 @@
+Agenda Doc – Weekly Experience Team Meeting
+
+Note: Your title needs to be concise and represent the meetings topic and agenda
+
+
+
+Item
+
+Details
+
+Resources
+
+Wiki Page, Project Updates, Marketing Plan
+
+Review Critical KPIs
+
+Dashboard
+
+Other Agenda Items
+
+Mention below
+
+
+
+Note: There are some meetings where the group will need to go through resources before the actual meeting. If their resources needed prior to the meeting or brought up during the meeting, it’s important to add them to the top of the document.
+
+Meeting Date: Feb 10, 2023
+
+Meeting Time: 12:30 PM – 1:30 PM
+
+Attendees: Ryan, Rachael, Alex
+
+
+
+Note: Having dates, time, and attendees helps keep the document structured and makes finding historical notes, action items, deliverables, and accountability easier.
+
+
+
+1. Meeting Goals / Key Objectives
+
+Note: Having clearly defined meeting goals and key objectives for each meeting will help you and the attendees stay on track and create parking lot items as conversations start to get off track.
+
+
+
+Example: Finalize decisions on scope changes for GTM plan
+
+Example: Identify blockers for next week’s deliverables
+
+
+
+2. Agenda Items
+
+Note: Having dates, time, and attendees helps keep the document structured and makes finding historical notes, action items, deliverables, and accountability easier.
+
+
+
+For each meeting, you should have an agenda that you want to cover. These can be topics that are carried over from previous meetings or completely brand new.
+
+
+
+Before the meeting you should add agenda items. These are your main bullet points
+
+During the meeting you should be taking notes. Mention names of the people who had a question or answer. These are you sub bullet points.
+
+
+
+By keeping track of who asked what questions or said what helps keep track of different opinions and thoughts, especially when conversation become complicated and complex.
+
+
+
+Carried forward from last week:
+
+(user A) Issue with new report variables
+
+Topics for this week 
+
+(Brandon) Discuss next steps on GTM Plan
+
+(Lily) why are we going live after Wednesday
+
+(Brandon) - there is no other slot left, given that reps have other trainings before that
+
+(Brandon) Discuss changes introduced to the scope
+
+Decided to change aggregating logic
+
+New sample file attached
+
+(Ben) Check with Sid how to tackle failing reports
+
+(Hannah) Talk about new requirement
+
+
+
+3. Action Items
+
+Note: Having action items allow everyone to know exactly what needs to be done and who/what team is responsible for delivering the items. This allows for clear accountability and communication for follow ups
+
+
+
+Brandon to submit a revised GTM plan by Feb 15.
+
+Hannah to gather feedback on new requirements by next week’s meeting.
+
+Ben to investigate failing reports and share findings by [date].
+
+
+
+4. Risks/Issues Log
+
+Note: Having a log where you keeping tracked of discussed risks, issues, dependencies, etc. is important for risk management and mitigation planning.
+
+Issue: Lack of testing resources before launchImpact: Potential delay in go-liveOwner: [Name]
+
+
+
+5. Parking Lot
+
+Note: Your parking lot is a section is for when during the main meeting agenda, the discussion goes off topic. Adding a parking lot section allows you to note these down without derailing the meeting, and if time allows, can be discussed at the end of the meeting.
+
+
+
+Example: Discuss customer feedback on the new feature
+
+Example: Address concerns around resource allocation
+
+
+
+Note: Keep record from all previous meetings in a reverse chronological order, and use a consistent format 
+
+Reverse Chronological Order of Past Meetings
+
+Feb 3, 2023
+
+
+
+Carried forward from last week:
+
+None
+
+(Brandon) Brainstorm ideas on GTM
+
+(Brandon) Discussion on Launch plan
+

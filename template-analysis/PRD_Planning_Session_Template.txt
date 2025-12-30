@@ -1,0 +1,222 @@
+PRD Planning Session Notes
+
+Note: This template captures discussion and decisions from PRD planning meetings. Use it to document context, decisions, and open questions that will feed into the final PRD.
+
+
+
+Date: [Date]
+
+Feature/Initiative: [Name]
+
+PRD Owner: [PM Name]
+
+Attendees: [Names and Roles]
+
+PRD Link: [Link to PRD document]
+
+
+
+1. Problem Statement Discussion
+
+Note: Align on the problem before discussing solutions. Ensure everyone understands the 'why'.
+
+Problem as Discussed
+
+[Key problem statement]
+
+[Supporting context mentioned]
+
+
+
+User Quotes/Evidence Shared
+
+"[Quote from user research]"
+
+[Data point mentioned]
+
+
+
+Alignment Check
+
+Team aligned on problem: [Yes / Needs discussion]
+
+Open questions about problem: [Questions raised]
+
+
+
+2. Solution Discussion
+
+Note: Capture different solution ideas discussed. Note pros, cons, and why decisions were made.
+
+Option A: [Solution Name]
+
+Description: [Brief description]
+
+Pros: [Advantages discussed]
+
+Cons: [Disadvantages/concerns raised]
+
+Effort Estimate: [T-shirt size: S/M/L/XL]
+
+Raised by: [Name]
+
+
+
+Option B: [Solution Name]
+
+Description: [Brief description]
+
+Pros: [Advantages]
+
+Cons: [Disadvantages]
+
+Effort Estimate: [Size]
+
+
+
+Decision
+
+Selected Approach: [Which option and why]
+
+Decision Made By: [Name/Role]
+
+Dissenting Opinions: [Any disagreements noted]
+
+
+
+3. Scope Discussion
+
+Note: Define what's in and out of scope. Be explicit about what we're NOT doing.
+
+In Scope (Must Have)
+
+[Feature/capability 1]
+
+[Feature/capability 2]
+
+
+
+In Scope (Nice to Have)
+
+[Feature that could be cut if needed]
+
+
+
+Out of Scope (Explicitly Not Doing)
+
+[Feature/capability explicitly excluded]
+
+Reason: [Why excluded]
+
+
+
+Future Phases (Parking Lot)
+
+[Feature for future consideration]
+
+
+
+4. Technical Considerations
+
+Note: Capture technical constraints, dependencies, and architecture decisions discussed.
+
+Technical Constraints Raised
+
+[Constraint 1] - Raised by: [Name]
+
+[Constraint 2]
+
+
+
+Dependencies Identified
+
+[Dependency on team/system] - Owner: [Name]
+
+
+
+Architecture Decisions
+
+[Decision] - [Rationale]
+
+
+
+Technical Risks
+
+[Risk] - Mitigation: [Plan]
+
+
+
+5. Success Metrics Discussion
+
+Note: How will we measure success? Align on metrics before building.
+
+Primary Metric
+
+Metric: [Name]
+
+Current Baseline: [Current value]
+
+Target: [Goal value]
+
+Measurement Method: [How we'll track]
+
+
+
+Secondary Metrics
+
+[Metric 2] - Target: [Value]
+
+[Metric 3] - Target: [Value]
+
+
+
+Guardrail Metrics
+
+[Metric we don't want to negatively impact]
+
+
+
+6. Timeline & Milestones
+
+Note: Align on expected timeline. Be realistic about dependencies and risks.
+
+Target Launch: [Date]
+
+Key Milestones: 
+
+Design Complete: [Date]
+
+Dev Complete: [Date]
+
+QA Complete: [Date]
+
+Beta: [Date]
+
+GA: [Date]
+
+Timeline Risks: [What could delay us]
+
+
+
+7. Open Questions
+
+Note: Track unresolved questions. Assign owners to get answers.
+
+Question: [Unresolved question]
+
+Owner to answer: [Name]
+
+Needed by: [Date]
+
+Impact if not answered: [Blocking what?]
+
+
+
+8. Action Items
+
+[Action] - Owner: [Name] - Due: [Date]
+
+Update PRD with decisions - Owner: [PM] - Due: [Date]
+
+Schedule follow-up: [Yes/No] - [When]
+
